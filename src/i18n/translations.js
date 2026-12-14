@@ -5,7 +5,7 @@
 export const translations = {
   es: {
     common: {
-      brand: 'Fernando Ramírez',
+      brand: 'Bernardo Nolasco',
       languageLabel: 'Idioma',
       languageOptions: { es: 'ES', en: 'EN' },
       portfolioBadge: 'Portafolio 2025',
@@ -27,15 +27,15 @@ export const translations = {
       ],
     },
     hero: {
-      title: 'Fernando Ramírez',
-      subtitle: 'Desarrollador Fullstack · Ing. Software',
-      description: 'Estudiante de 7º semestre con gusto por construir soluciones digitales y resolver problemas',
+      title: 'Bernardo Nolasco',
+      subtitle: 'Visión por Computadora · Backend · Edge Computing',
+      description: 'Estudiante de 7º semestre de Ingeniería de Software en la UAQ. Construyendo soluciones en Visión por Computadora, sistemas Backend y Edge AI.',
       cta: 'Ver Proyectos',
     },
     about: {
       title: 'Sobre Mí',
       paragraphs: [
-        'Estudiante de Ingeniería de Software con enfoque en desarrollo fullstack y con interes en el analísis de datos, me apasiona resolver problemas usando mis conociemientos en el desarrollo de software y experiencias de usuario, para no solo desarrollar algo que funcione si no que también se vea bien.',
+        'Estudiante de 7º semestre de Ingeniería de Software en la Universidad Autónoma de Querétaro (UAQ). Enfocado en Visión por Computadora, sistemas backend y despliegues de Edge AI. Experiencia en producción con Azure (FastAPI + PostgreSQL) y AWS, e investigador publicado en la revista TeCEO.',
       ],
     },
     skills: {
@@ -131,7 +131,7 @@ export const translations = {
   },
   en: {
     common: {
-      brand: 'Fernando Ramírez',
+      brand: 'Bernardo Nolasco',
       languageLabel: 'Language',
       languageOptions: { es: 'ES', en: 'EN' },
       portfolioBadge: 'Portfolio 2025',
@@ -153,15 +153,15 @@ export const translations = {
       ],
     },
     hero: {
-      title: 'Fernando Ramírez',
-      subtitle: 'Fullstack Developer · Software Engineering',
-      description: 'Seventh-semester Software Engineering student. I like building things that actually work, from UI to database.',
+      title: 'Bernardo Nolasco',
+      subtitle: 'Computer Vision · Backend · Edge Computing',
+      description: '7th-semester Software Engineering student at UAQ. Building at the intersection of Computer Vision, Backend Engineering, and Edge AI.',
       cta: 'See Projects',
     },
     about: {
       title: 'About Me',
       paragraphs: [
-        'Software Engineering student with a focus on fullstack development and an interest in data analysis. I am passionate about solving problems using my knowledge in software development and user experience, to not only build something that works but also looks good.',
+        '7th-semester Software Engineering student at the Autonomous University of Querétaro (UAQ). Focused on Computer Vision, backend systems, and edge AI deployments. Production experience with Azure (FastAPI + PostgreSQL) and AWS, and published researcher in the TeCEO journal.',
       ],
     },
     skills: {

@@ -25,14 +25,14 @@ const CONTACT_LINKS = [
   {
     key: 'linkedin',
     icon: <FaLinkedin size={19} />,
-    href: 'https://www.linkedin.com/in/ferram-garcia',
-    display: 'in/ferram-garcia',
+    href: 'https://www.linkedin.com/in/bernardonolasco',
+    display: 'in/bernardonolasco',
   },
   {
     key: 'github',
     icon: <FaGithub size={19} />,
-    href: 'https://github.com/dferram',
-    display: '@dferram',
+    href: 'https://github.com/RogueBaker01',
+    display: '@RogueBaker01',
   },
   {
     key: 'cv',
@@ -43,8 +43,8 @@ const CONTACT_LINKS = [
   {
     key: 'email',
     icon: <FaEnvelope size={19} />,
-    href: 'mailto:dferramm@gmail.com',
-    display: 'dferramm@gmail.com',
+    href: 'https://bernardonolasco.me',
+    display: 'bernardonolasco.me',
   },
 ];
 

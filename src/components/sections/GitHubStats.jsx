@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { useI18n } from '@/i18n/I18nProvider';
 import { useTheme } from '@/context/ThemeContext';
 
-export default function GitHubStats({ username = 'dferram' }) {
+export default function GitHubStats({ username = 'RogueBaker01' }) {
   const { t } = useI18n();
   const { currentTheme } = useTheme();
 
