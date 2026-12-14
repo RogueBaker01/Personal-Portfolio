@@ -393,4 +393,5 @@ const projectsDataRaw = [
   },
 ];
 
-export const projectsData = processImagePaths(projectsDataRaw);
+export const PROJECTS_DATA = processImagePaths(projectsDataRaw);
+export const projectsData = PROJECTS_DATA;
