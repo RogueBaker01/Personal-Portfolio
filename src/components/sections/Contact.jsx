@@ -43,8 +43,8 @@ const CONTACT_LINKS = [
   {
     key: 'email',
     icon: <FaEnvelope size={19} />,
-    href: 'https://bernardonolasco.me',
-    display: 'bernardonolasco.me',
+    href: 'mailto:rogue010412@outlook.com',
+    display: 'rogue010412@outlook.com',
   },
 ];
 
