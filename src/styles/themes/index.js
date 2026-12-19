@@ -14,6 +14,7 @@ import forestGreenTheme from './forest-green';
 import sunsetWarmTheme from './sunset-warm';
 import midnightPurpleTheme from './midnight-purple';
 import racingRedTheme from './racing-red';
+import cyberSlateTheme from './cyber-slate';
 
 /* 
  * ════════════════════════════════════════════════════════
@@ -34,7 +35,7 @@ import racingRedTheme from './racing-red';
  *  Para ver una preview de cada tema, abre /estilos en el navegador.
  */
 
-export const activeTheme = retroSolarTheme;
+export const activeTheme = cyberSlateTheme;
 
 /* 
  * EXPORTACION DE TODOS LOS TEMAS
@@ -52,6 +53,7 @@ export const allThemes = {
   sunsetWarm: sunsetWarmTheme,
   midnightPurple: midnightPurpleTheme,
   racingRed: racingRedTheme,
+  cyberSlate: cyberSlateTheme,
 };
 
 /* Exportaciones individuales por si las necesitas */

@@ -2,6 +2,29 @@ import { getImagePath } from '@/utils/paths';
 
 export const JOURNEY_DATA = [
   {
+    id: 'hackathon-apolo',
+    marker: { es: '2º Lugar', en: '2nd Place' },
+    markerSub: { es: 'Apolo', en: 'Apolo' },
+    title: {
+      es: 'Hackathon Apolo — 2º Lugar',
+      en: 'Hackathon Apolo — 2nd Place',
+    },
+    role: {
+      es: 'Segundo Lugar General',
+      en: '2nd Place Overall',
+    },
+    date: {
+      es: 'Hackathon Apolo',
+      en: 'Hackathon Apolo',
+    },
+    description: {
+      es: 'Obtención del 2º lugar en el Hackathon Apolo desarrollando una solución técnica completa en equipo.',
+      en: 'Awarded 2nd place at Hackathon Apolo building a complete technical solution as a team.',
+    },
+    imageUrl: getImagePath('/logos/github.png'),
+    invertLogo: false,
+  },
+  {
     id: 'hackathon-troyano-2026',
     marker: { es: '2026', en: '2026' },
     markerSub: { es: 'IRIS', en: 'IRIS' },

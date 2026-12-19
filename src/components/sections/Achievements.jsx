@@ -16,18 +16,18 @@ export default function Achievements() {
 
   const featured = {
     Icon: FaTrophy,
-    kind: isEs ? 'Investigación Publicada' : 'Published Research',
-    title: isEs ? 'Artículo en Revista TeCEO' : 'TeCEO Journal Publication',
-    date: '2024',
+    kind: isEs ? 'Premio Hackathon' : 'Hackathon Award',
+    title: 'Hackathon Apolo',
+    date: isEs ? '2º Lugar' : '2nd Place',
     desc: isEs
-      ? 'Segmentación de movimiento en video mediante algoritmos de clustering (DBSCAN y K-Means). Presentado en el Verano de la Ciencia UAQ 2024 — doi:10.56913/teceo.6.12.119-128.'
-      : 'Video motion segmentation using DBSCAN and K-Means clustering. Presented at UAQ Science Summer 2024 — doi:10.56913/teceo.6.12.119-128.',
+      ? 'Segundo lugar en el Hackathon Apolo, desarrollando una solución tecnológica bajo presión en equipo.'
+      : 'Second place winner at Hackathon Apolo, building a full technical solution under competition constraints.',
   };
 
   const items = [
-    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon Troyano 2026 — IRIS', date: '2026' },
+    { Icon: FaTrophy, kind: isEs ? 'Publicación Científica' : 'Published Paper', title: isEs ? 'Revista TeCEO (UAQ)' : 'TeCEO Journal (UAQ)', date: '2024' },
+    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon Troyano — IRIS', date: '2026' },
     { Icon: FaRocket, kind: isEs ? 'Hackathon Global' : 'Global Hackathon', title: 'NASA Space Apps Challenge', date: '2025' },
-    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon FIF UAQ', date: '2025' },
   ];
 
   return (
@@ -80,10 +80,10 @@ export default function Achievements() {
           <div className="shrink-0 flex md:flex-col items-center md:items-end gap-3 md:gap-1 md:border-l md:border-black/10 md:pl-10 border-t md:border-t-0 border-black/10 pt-6 md:pt-0">
             <FaTrophy className="text-accent" size={22} />
             <span className="text-5xl md:text-6xl font-black text-accent leading-none tracking-tight">
-              TeCEO
+              {isEs ? '2º Lugar' : '2nd Place'}
             </span>
             <span className="text-sm font-semibold text-muted">
-              {isEs ? 'Verano de la Ciencia UAQ' : 'UAQ Science Summer'}
+              Hackathon Apolo
             </span>
           </div>
         </motion.article>
