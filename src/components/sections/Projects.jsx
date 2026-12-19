@@ -23,18 +23,9 @@ const cardVariants = {
 
 const getRepoLogo = (repoName) => {
   const name = repoName.toLowerCase().replace(/[-_\s]/g, '');
-  if (name.includes('heimdall')) return getImagePath('/logos/nasa.png');
-  if (name.includes('archconfig')) return getImagePath('/logos/arch-linux.svg');
-  if (name.includes('honatu')) return getImagePath('/logos/honatu.png');
-  if (name.includes('aniei')) return getImagePath('/logos/aniei.png');
-  if (name.includes('visionfeast')) return getImagePath('/logos/visionfeast.png');
-  if (name.includes('razoconnect')) return getImagePath('/logos/razoconnect.png');
+  if (name.includes('bluesentinel')) return getImagePath('/logos/nasa.png');
   if (name.includes('taskkey')) return getImagePath('/logos/taskkey.png');
-  if (name.includes('fuzzy')) return getImagePath('/logos/fuzzymed.png');
-  if (name.includes('leetcode')) return getImagePath('/logos/leetcode.png');
-  if (name.includes('githubcourse')) return getImagePath('/logos/sac-github-course.png');
   if (name.includes('devpal')) return getImagePath('/logos/devpal.png');
-  
   return getImagePath('/logos/github.png');
 };
 
@@ -50,7 +41,7 @@ export default function Projects() {
   const [openId, setOpenId] = useState(null);
 
   useEffect(() => {
-    const CACHE_KEY = 'gh_repos_dferram';
+    const CACHE_KEY = 'gh_repos_RogueBaker01';
     const TTL = 3600e3; // 1h — the unauthenticated API allows only 60 req/h
     const readCache = () => {
       try { return JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); }
@@ -66,20 +57,12 @@ export default function Projects() {
       }
       try {
         setLoading(true);
-        const response = await fetch('https://api.github.com/users/dferram/repos?sort=updated&per_page=15');
+        const response = await fetch('https://api.github.com/users/RogueBaker01/repos?sort=updated&per_page=15');
         if (!response.ok) throw new Error('Error fetching repos');
         let data = await response.json();
 
-        // Filter out forks and sort by stars/updated
-        data = data.filter(r => !r.fork);
-
-        // Heimdall is a fork of the team repo but a flagship project — include it explicitly
-        if (!data.some(r => r.name.toLowerCase() === 'heimdall')) {
-          try {
-            const heimdallRes = await fetch('https://api.github.com/repos/dferram/Heimdall');
-            if (heimdallRes.ok) data.unshift(await heimdallRes.json());
-          } catch { /* best-effort — keep the main list */ }
-        }
+        // Filter out forks and profile repo
+        data = data.filter(r => !r.fork && r.name.toLowerCase() !== 'roguebaker01' && r.name.toLowerCase() !== 'roguebaker01.github.io');
 
         try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data })); } catch { /* quota */ }
         setRepos(data);

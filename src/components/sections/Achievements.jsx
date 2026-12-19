@@ -15,19 +15,19 @@ export default function Achievements() {
   const isEs = language === 'es';
 
   const featured = {
-    Icon: FaRocket,
-    kind: isEs ? 'Hackathon Global' : 'Global Hackathon',
-    title: 'NASA Space Apps Challenge',
-    date: 'Nov 2026',
+    Icon: FaTrophy,
+    kind: isEs ? 'Investigación Publicada' : 'Published Research',
+    title: isEs ? 'Artículo en Revista TeCEO' : 'TeCEO Journal Publication',
+    date: '2024',
     desc: isEs
-      ? 'Heimdall — dashboard de monitoreo de seguridad contra incendios en naves espaciales, construido para el hackathon global de NASA.'
-      : 'Heimdall — a spacecraft fire-safety monitoring dashboard built for NASA\u2019s global hackathon.',
+      ? 'Segmentación de movimiento en video mediante algoritmos de clustering (DBSCAN y K-Means). Presentado en el Verano de la Ciencia UAQ 2024 — doi:10.56913/teceo.6.12.119-128.'
+      : 'Video motion segmentation using DBSCAN and K-Means clustering. Presented at UAQ Science Summer 2024 — doi:10.56913/teceo.6.12.119-128.',
   };
 
   const items = [
-    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon FIF', date: isEs ? 'Abr 2026' : 'Apr 2026' },
-    { Icon: FaGoogle, kind: 'Workshop', title: 'Google Build with AI', date: isEs ? 'Mayo 2026' : 'May 2026' },
-    { Icon: FaAws, kind: 'Summit', title: 'AWS Summit México', date: '2026' },
+    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon Troyano 2026 — IRIS', date: '2026' },
+    { Icon: FaRocket, kind: isEs ? 'Hackathon Global' : 'Global Hackathon', title: 'NASA Space Apps Challenge', date: '2025' },
+    { Icon: FaLaptopCode, kind: 'Hackathon', title: 'Hackathon FIF UAQ', date: '2025' },
   ];
 
   return (
@@ -80,10 +80,10 @@ export default function Achievements() {
           <div className="shrink-0 flex md:flex-col items-center md:items-end gap-3 md:gap-1 md:border-l md:border-black/10 md:pl-10 border-t md:border-t-0 border-black/10 pt-6 md:pt-0">
             <FaTrophy className="text-accent" size={22} />
             <span className="text-5xl md:text-6xl font-black text-accent leading-none tracking-tight">
-              Top 12
+              TeCEO
             </span>
             <span className="text-sm font-semibold text-muted">
-              {isEs ? 'de 98 equipos' : 'of 98 teams'}
+              {isEs ? 'Verano de la Ciencia UAQ' : 'UAQ Science Summer'}
             </span>
           </div>
         </motion.article>
@@ -119,10 +119,10 @@ export default function Achievements() {
 
         <motion.div className="mt-10 flex justify-center" {...fadeUp(0.4)}>
           <Link
-            to="/experiencias"
+            to="/recorrido"
             className="inline-flex items-center gap-2 text-accent font-bold hover:underline"
           >
-            {isEs ? 'Todas las experiencias' : 'All experiences'} <FaArrowRight size={12} />
+            {isEs ? 'Ver recorrido completo' : 'See full journey'} <FaArrowRight size={12} />
           </Link>
         </motion.div>
       </div>

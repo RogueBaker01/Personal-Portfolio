@@ -35,10 +35,10 @@ const CONTACT_LINKS = [
     display: '@RogueBaker01',
   },
   {
-    key: 'cv',
+    key: 'orcid',
     icon: <FaFilePdf size={19} />,
-    href: getImagePath('/cv/CV-01.pdf'),
-    display: 'PDF',
+    href: 'https://orcid.org/0009-0009-1507-7530',
+    display: 'ORCID · 0009-0009-1507-7530',
   },
   {
     key: 'email',

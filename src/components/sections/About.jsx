@@ -154,8 +154,8 @@ export default function About() {
                 <div className="relative aspect-[3/4] lg:aspect-auto lg:h-full w-full overflow-hidden rounded-2xl border border-accent/20 bg-primary-dark">
                   <img
                     src={getImagePath(PROFILE_PHOTO)}
-                    alt="Fernando Ramírez"
-                    className="w-full h-full object-cover object-[60%_65%] scale-[1.75] origin-[75%_82%]"
+                    alt="Bernardo Nolasco"
+                    className="w-full h-full object-cover object-center"
                   />
                   {/* Subtle warm vignette for depth */}
                   <div

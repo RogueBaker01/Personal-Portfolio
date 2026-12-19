@@ -131,28 +131,21 @@ export default function Hero() {
           className="relative z-10 flex flex-col items-center gap-5 px-6 text-center max-w-3xl w-full"
           style={{ opacity: infoOpacity, y: infoY }}
         >
-          {/* Colgate badge */}
+          {/* UAQ badge */}
           <div
             className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-primary-dark/80 px-4 py-1.5 text-sm md:text-base font-semibold text-foreground backdrop-blur-md shadow-clean"
           >
-            <span className="rounded-md bg-accent px-1.5 py-1 flex items-center">
-              <img
-                src={getImagePath('/work/colgate-palmolive.png')}
-                alt="Colgate-Palmolive"
-                className="h-4 w-auto object-contain brightness-0 invert"
-              />
-            </span>
             <span>
               {language === 'es'
-                ? 'Intern Procurement Data Analyst en '
-                : 'Intern Procurement Data Analyst at '}
-              <span className="font-bold text-accent">Colgate-Palmolive</span>
+                ? 'Ingeniería de Software · '
+                : 'Software Engineering · '}
+              <span className="font-bold text-accent">UAQ</span>
             </span>
           </div>
 
           {/* Name */}
           <h1 className="text-5xl font-black text-foreground md:text-7xl leading-tight">
-            {title ?? 'Fernando Ramírez'}
+            {title ?? 'Bernardo Nolasco'}
           </h1>
 
           {/* Role */}
